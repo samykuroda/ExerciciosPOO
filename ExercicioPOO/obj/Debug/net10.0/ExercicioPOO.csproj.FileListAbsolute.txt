@@ -1,0 +1,14 @@
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\bin\Debug\net10.0\ExercicioPOO.exe
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\bin\Debug\net10.0\ExercicioPOO.deps.json
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\bin\Debug\net10.0\ExercicioPOO.runtimeconfig.json
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\bin\Debug\net10.0\ExercicioPOO.dll
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\bin\Debug\net10.0\ExercicioPOO.pdb
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\obj\Debug\net10.0\ExercicioPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\obj\Debug\net10.0\ExercicioPOO.AssemblyInfoInputs.cache
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\obj\Debug\net10.0\ExercicioPOO.AssemblyInfo.cs
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\obj\Debug\net10.0\ExercicioPOO.csproj.CoreCompileInputs.cache
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\obj\Debug\net10.0\ExercicioPOO.dll
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\obj\Debug\net10.0\refint\ExercicioPOO.dll
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\obj\Debug\net10.0\ExercicioPOO.pdb
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\obj\Debug\net10.0\ExercicioPOO.genruntimeconfig.cache
+C:\Users\samira.kkjkoli\source\repos\ExercicioPOO\ExercicioPOO\obj\Debug\net10.0\ref\ExercicioPOO.dll
